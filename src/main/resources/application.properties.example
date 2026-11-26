@@ -1,0 +1,31 @@
+# ============================================================
+# AutoCare Pro - Backend (Spring Boot + MongoDB)
+# ============================================================
+# IMPORTANTE: copia este archivo como "application.properties"
+# y reemplaza <TU_CONEXION_ATLAS> por tu connection string real.
+# El archivo "application.properties" NO se sube al repositorio
+# porque contiene credenciales.
+# ============================================================
+
+# Puerto donde se levanta la API REST
+server.port=8081
+
+# Conexion a MongoDB Atlas (gratis).
+# El nombre de la base de datos es "autocare".
+# Ejemplo: mongodb+srv://USUARIO:CLAVE@cluster0.xxxxx.mongodb.net/autocare?retryWrites=true&w=majority
+spring.mongodb.uri=<TU_CONEXION_ATLAS>
+
+# Alternativa si usas MongoDB local:
+# spring.mongodb.uri=mongodb://localhost:27017/autocare
+
+# ------------------------------------------------------------
+# JWT
+# - secret: clave para firmar los tokens (debe tener 32+ caracteres)
+# - expiracion-ms: duracion del token en milisegundos (86400000 = 24 horas)
+# ------------------------------------------------------------
+app.jwt.secret=autocare-pro-secreto-super-largo-para-firmar-tokens-jwt-2024
+app.jwt.expiracion-ms=86400000
+
+# Swagger UI
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.api-docs.path=/v3/api-docs

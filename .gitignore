@@ -1,0 +1,10 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+
+# Credenciales reales (NO subir al repositorio publico)
+src/main/resources/application.properties
