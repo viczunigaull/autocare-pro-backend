@@ -6,7 +6,8 @@
     "descripcion": "Aceite 100% sintético de alto rendimiento. Protege el motor en arranques en frío y ayuda a mantener el motor limpio. Recomendado para cambios cada 5.000 a 10.000 km.",
     "precio": 34990,
     "stock": 25,
-    "imagen": "/IMG/aceite-5w30.jpg"
+    "imagen": "/IMG/aceite-5w30.jpg",
+    "stockCritico": 10
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "descripcion": "Filtro de aceite de carcasa reforzada con válvula antirretorno. Compatible con la mayoría de motores de 1.6 a 2.0 L. Cámbialo junto con cada cambio de aceite.",
     "precio": 8500,
     "stock": 40,
-    "imagen": "/IMG/filtro-aceite.jpg"
+    "imagen": "/IMG/filtro-aceite.jpg",
+    "stockCritico": 10
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "descripcion": "Filtro de aire cónico lavable y reutilizable que mejora el flujo de aire al motor. Aporta mejor respuesta del acelerador y un consumo más eficiente.",
     "precio": 19990,
     "stock": 18,
-    "imagen": "/IMG/filtro-aire.jpg"
+    "imagen": "/IMG/filtro-aire.jpg",
+    "stockCritico": 10
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "descripcion": "Shampoo de pH neutro con cera incorporada. Limpia sin dañar la pintura y deja una capa protectora con brillo. Rinde hasta 30 lavados.",
     "precio": 12990,
     "stock": 30,
-    "imagen": "/IMG/shampoo-cera.jpg"
+    "imagen": "/IMG/shampoo-cera.jpg",
+    "stockCritico": 10
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "descripcion": "Pack de 3 paños de microfibra de alta densidad. No dejan pelusas ni rayan la pintura. Aptos para secado, pulido y limpieza interior.",
     "precio": 5490,
     "stock": 50,
-    "imagen": "/IMG/microfibra.jpg"
+    "imagen": "/IMG/microfibra.jpg",
+    "stockCritico": 10
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "descripcion": "Limpiador que disuelve el polvo de frenos y la suciedad incrustada en llantas. Fórmula segura para aleación y cromo.",
     "precio": 8990,
     "stock": 22,
-    "imagen": "/IMG/limpiador-llantas.jpg"
+    "imagen": "/IMG/limpiador-llantas.jpg",
+    "stockCritico": 10
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "descripcion": "Par de ampolletas LED H7 con mayor luminosidad y menor consumo que las halógenas. Luz blanca de 6000K y larga vida útil.",
     "precio": 21990,
     "stock": 15,
-    "imagen": "/IMG/ampolleta.jpg"
+    "imagen": "/IMG/ampolleta.jpg",
+    "stockCritico": 10
   },
   {
     "id": 8,
@@ -69,7 +76,8 @@
     "descripcion": "Set de fusibles de distintos amperajes (5A a 40A) con pinza extractora. Ideal para tener de respaldo en la guantera.",
     "precio": 4500,
     "stock": 60,
-    "imagen": "/IMG/fusibles.jpg"
+    "imagen": "/IMG/fusibles.jpg",
+    "stockCritico": 10
   },
   {
     "id": 9,
@@ -78,7 +86,8 @@
     "descripcion": "Batería sellada de 12V y 60AH, libre de mantención. Buen desempeño de arranque en climas fríos. Consulta compatibilidad con tu vehículo.",
     "precio": 68990,
     "stock": 8,
-    "imagen": "/IMG/bateria.jpg"
+    "imagen": "/IMG/bateria.jpg",
+    "stockCritico": 10
   },
   {
     "id": 10,
@@ -87,7 +96,8 @@
     "descripcion": "Gata hidráulica tipo caimán con capacidad de 2 toneladas. Estructura de acero y bajo perfil para levantar el vehículo de forma estable.",
     "precio": 38000,
     "stock": 12,
-    "imagen": "/IMG/gata.jpg"
+    "imagen": "/IMG/gata.jpg",
+    "stockCritico": 10
   },
   {
     "id": 11,
@@ -96,7 +106,8 @@
     "descripcion": "Compresor portátil con manómetro digital y apagado automático al alcanzar la presión elegida. Se conecta al encendedor del vehículo.",
     "precio": 24990,
     "stock": 20,
-    "imagen": "/IMG/compresor.jpg"
+    "imagen": "/IMG/compresor.jpg",
+    "stockCritico": 10
   },
   {
     "id": 12,
@@ -105,7 +116,8 @@
     "descripcion": "Cables pasa corriente de 3 metros con pinzas reforzadas y aislación resistente. Para partir el vehículo cuando la batería se descarga.",
     "precio": 11990,
     "stock": 16,
-    "imagen": "/IMG/cables.jpg"
+    "imagen": "/IMG/cables.jpg",
+    "stockCritico": 10
   },
   {
     "id": 13,
@@ -114,7 +126,8 @@
     "descripcion": "Motor de arranque de 12V y 1.4 kW con piñón reforzado. Compatible con motores bencineros de 1.4 a 2.0 L. Reemplaza el arranque original sin modificaciones.",
     "precio": 89990,
     "stock": 10,
-    "imagen": "/IMG/motor-partida.jpg"
+    "imagen": "/IMG/motor-partida.jpg",
+    "stockCritico": 10
   },
   {
     "id": 14,
@@ -123,7 +136,8 @@
     "descripcion": "Correa de distribución de alta resistencia con tensor y rodamientos. Recomendado para la mantención preventiva según el kilometraje del fabricante.",
     "precio": 45990,
     "stock": 14,
-    "imagen": "/IMG/correa-distribucion.jpg"
+    "imagen": "/IMG/correa-distribucion.jpg",
+    "stockCritico": 10
   },
   {
     "id": 15,
@@ -132,7 +146,8 @@
     "descripcion": "Juego de pastillas cerámicas con patines antivibración y clips de montaje. Baja generación de polvo y frenado silencioso.",
     "precio": 28990,
     "stock": 24,
-    "imagen": "/IMG/pastillas-freno.jpg"
+    "imagen": "/IMG/pastillas-freno.jpg",
+    "stockCritico": 10
   },
   {
     "id": 16,
@@ -141,7 +156,8 @@
     "descripcion": "Par de discos ventilados de hierro fundido para mejor disipación del calor. Verifica el diámetro y el número de pernos de tu vehículo.",
     "precio": 74990,
     "stock": 12,
-    "imagen": "/IMG/disco-freno.jpg"
+    "imagen": "/IMG/disco-freno.jpg",
+    "stockCritico": 10
   },
   {
     "id": 17,
@@ -150,7 +166,8 @@
     "descripcion": "Par de tambores de freno balanceados con superficie de fricción rectificada. Ideales para reemplazo por desgaste o ruido.",
     "precio": 58990,
     "stock": 9,
-    "imagen": "/IMG/tambor-freno.jpg"
+    "imagen": "/IMG/tambor-freno.jpg",
+    "stockCritico": 10
   },
   {
     "id": 18,
@@ -159,7 +176,8 @@
     "descripcion": "Kit de embrague con disco, plato de presión y collarín de empuje. Restaura la transmisión de fuerza y suaviza el accionamiento del pedal.",
     "precio": 129990,
     "stock": 7,
-    "imagen": "/IMG/embrague.jpg"
+    "imagen": "/IMG/embrague.jpg",
+    "stockCritico": 10
   },
   {
     "id": 19,
@@ -168,7 +186,8 @@
     "descripcion": "Set de 4 pistones con anillos de compresión y de aceite. Fabricados en aleación de aluminio para motores de 1.6 a 2.0 L.",
     "precio": 159990,
     "stock": 6,
-    "imagen": "/IMG/pistones.jpg"
+    "imagen": "/IMG/pistones.jpg",
+    "stockCritico": 10
   },
   {
     "id": 20,
@@ -177,7 +196,8 @@
     "descripcion": "Parachoques delantero de ABS reforzado con soportes de montaje. Acabado listo para pintar según el color del vehículo.",
     "precio": 119990,
     "stock": 5,
-    "imagen": "/IMG/parachoques-delantero.jpg"
+    "imagen": "/IMG/parachoques-delantero.jpg",
+    "stockCritico": 10
   },
   {
     "id": 21,
@@ -186,6 +206,7 @@
     "descripcion": "Parachoques trasero de ABS reforzado con soportes y guías de montaje. Acabado listo para pintar.",
     "precio": 109990,
     "stock": 5,
-    "imagen": "/IMG/parachoques-trasero.jpg"
+    "imagen": "/IMG/parachoques-trasero.jpg",
+    "stockCritico": 10
   }
 ]

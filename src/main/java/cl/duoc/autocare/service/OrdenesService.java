@@ -1,7 +1,9 @@
 package cl.duoc.autocare.service;
 
+import cl.duoc.autocare.model.ItemOrden;
 import cl.duoc.autocare.model.Orden;
 import cl.duoc.autocare.repository.RepositorioOrdenes;
+import cl.duoc.autocare.repository.RepositorioProductos;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
@@ -18,9 +20,11 @@ import java.util.Optional;
 public class OrdenesService {
 
     private final RepositorioOrdenes repositorio;
+    private final RepositorioProductos repositorioProductos;
 
-    public OrdenesService(RepositorioOrdenes repositorio) {
+    public OrdenesService(RepositorioOrdenes repositorio, RepositorioProductos repositorioProductos) {
         this.repositorio = repositorio;
+        this.repositorioProductos = repositorioProductos;
     }
 
     public List<Orden> listar() {
@@ -42,7 +46,23 @@ public class OrdenesService {
         if (orden.getEstado() == null || orden.getEstado().isBlank()) {
             orden.setEstado("Pendiente");
         }
-        return repositorio.save(orden);
+        Orden guardada = repositorio.save(orden);
+        descontarStock(guardada);
+        return guardada;
+    }
+
+    /** Resta del stock de cada producto la cantidad comprada en la orden. */
+    private void descontarStock(Orden orden) {
+        for (ItemOrden item : orden.getItems()) {
+            if (item.getId() == null) {
+                continue;
+            }
+            repositorioProductos.findById(item.getId()).ifPresent(producto -> {
+                int nuevoStock = Math.max(0, producto.getStock() - item.getCantidad());
+                producto.setStock(nuevoStock);
+                repositorioProductos.save(producto);
+            });
+        }
     }
 
     public Orden actualizarEstado(String id, String estado) {

@@ -14,6 +14,9 @@ import lombok.Setter;
 @AllArgsConstructor
 public class ItemOrden {
 
+    /** Identificador del producto (se usa para descontar stock al crear la orden). */
+    private Long id;
+
     private String nombre;
     private int precio;
     private int cantidad;
